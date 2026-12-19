@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karan Jagota · KJ — AI Automation Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ed-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Sticky Glassmorphic Overlay Navigation -->
+    <header class="ed-nav" id="navbar">
+      <div class="ed-container ed-nav__inner">
+        <a href="#home" class="ed-brand">
+          <span class="ed-star ed-star--spin" style="color:currentColor;" data-star></span>
+          <span>KJ</span>
+          <span class="ed-brand__sub">Karan Jagota</span>
+        </a>
+
+        <nav class="ed-nav__links" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#work">Work<sup>04</sup></a>
+          <a href="#reel">Reel</a>
+          <a href="#about">About</a>
+          <a href="#highlights">Highlights<sup>04</sup></a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="ed-nav__cta">
+          <span class="ed-status-pill">
+            <span class="ed-live-dot"></span>
+            Available
+          </span>
+          <button type="button" class="ed-menu-btn" id="menu-open" aria-label="Open menu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Slide Drawer Menu -->
+    <div class="ed-drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Navigation menu">
+      <div class="ed-drawer__panel">
+        <div style="display:flex;align-items:center;justify-content:space-between;">
+          <span class="ed-brand">KJ Karan Jagota</span>
+          <button type="button" class="ed-modal__close" style="background:#fff;color:#111;border-color:#fff;" id="menu-close">Close</button>
+        </div>
+        <div class="ed-drawer__links">
+          <a href="#home"><span>Home</span><span>↗</span></a>
+          <a href="#work"><span>Work</span><span>04</span></a>
+          <a href="#reel"><span>Showreel</span><span>▶</span></a>
+          <a href="#about"><span>About</span><span>↗</span></a>
+          <a href="#highlights"><span>Highlights</span><span>04</span></a>
+          <a href="#faq"><span>FAQ</span><span>↗</span></a>
+          <a href="#contact"><span>Contact</span><span>↗</span></a>
+        </div>
+        <div style="margin-top:auto;font-size:12px;color:rgba(255,255,255,0.64);line-height:1.6;">
+          AI Automation Engineer | LLM Agents, RAG, MCP | .NET, Node.js
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-Bleed Animated Burnt-Orange Hero -->
+    <section class="ed-hero" id="home">
+      <div class="ed-hero__glow" aria-hidden="true"></div>
+      <div class="ed-hero__grid-lines" aria-hidden="true"></div>
+
+      <span class="ed-crosshair" style="left:25%;top:33.333%;">+</span>
+      <span class="ed-crosshair" style="left:50%;top:33.333%;">+</span>
+      <span class="ed-crosshair" style="left:75%;top:33.333%;">+</span>
+      <span class="ed-crosshair" style="left:25%;top:66.666%;">+</span>
+      <span class="ed-crosshair" style="left:50%;top:66.666%;">+</span>
+      <span class="ed-crosshair" style="left:75%;top:66.666%;">+</span>
+
+      <div class="ed-hero__watermark" id="hero-watermark" aria-hidden="true">KARAN</div>
+
+      <!-- Real Background-Removed Portrait Cutout -->
+      <div class="ed-hero__center" id="hero-portrait-wrap" aria-hidden="true">
+        <img
+          class="ed-hero__portrait"
+          src="./assets/kj/karan-portrait-cutout.png"
+          alt="Karan Jagota studio portrait"
+        />
+      </div>
+
+      <div class="ed-container ed-hero__inner">
+        <div class="ed-hero__left">
+          <p class="ed-hero__eyebrow-copy">
+            AI Automation Engineer · LLM Agents, RAG, MCP · .NET, Node.js
+          </p>
+          <div>
+            <div class="ed-hero__year">
+              <span class="ed-star ed-star--spin" style="color:#fff;" data-star></span>
+              ©2026 · KJ Portfolio
+            </div>
+            <h1 class="ed-hero__name">
+              <span>Karan</span>
+              <span>Jagota</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="ed-hero__spacer"></div>
+
+        <div class="ed-hero__right">
+          <div class="ed-mini-card" id="hero-featured-card" title="Inspect Billing Sync Case Study">
+            <div class="ed-mini-card__img">
+              <img src="./finledger/docs/screenshots/06-ai-bill-scanner.png" alt="Billing Sync AI Bill Scanner" />
+            </div>
+            <div class="ed-mini-card__meta">
+              <span style="display:inline-flex;align-items:center;gap:6px;">
+                <span class="ed-star" data-star></span>
+                Billing Sync
+              </span>
+              <span>/AI Vision · .NET 9</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="ed-talk-card">
+            <div class="ed-talk-card__avatar">
+              <img src="./assets/kj/karan-avatar.png" alt="Karan Jagota" />
+            </div>
+            <div>
+              <div class="ed-talk-card__title">Let's Talk</div>
+              <div class="ed-talk-card__sub">AI Automation · .NET</div>
+            </div>
+            <div class="ed-talk-card__arrow">↗</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Kinetic Marquee -->
+    <div class="ed-marquee" aria-label="Core engineering capabilities">
+      <div class="ed-marquee__track">
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>LLM Agents</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>RAG Pipelines</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>MCP Servers</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>.NET 9 &amp; .NET 10</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>Node.js &amp; NestJS</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>React 19 &amp; Vue 3</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>AI Bill Extraction</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>LLM Agents</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>RAG Pipelines</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>MCP Servers</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>.NET 9 &amp; .NET 10</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>Node.js &amp; NestJS</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>React 19 &amp; Vue 3</span>
+        <span class="ed-marquee__item"><span class="ed-star" data-star></span>AI Bill Extraction</span>
+      </div>
+    </div>
+
+    <!-- Gallery-Grade Selected Projects Showcase -->
+    <section class="ed-section" id="work">
+      <div class="ed-container">
+        <div class="ed-work__header reveal">
+          <div>
+            <span class="ed-pill">
+              <span class="ed-star ed-star--spin" data-star></span>
+              Selected Showcases · Interactive Demos
+            </span>
+            <h2 class="ed-dual-title ed-work__title">
+              Selected <span class="muted">Projects.</span>
+            </h2>
+          </div>
+
+          <div class="ed-filters" role="group" aria-label="Filter projects">
+            <button type="button" class="ed-filter-btn is-active" data-filter="all">All 04</button>
+            <button type="button" class="ed-filter-btn" data-filter="enterprise">Enterprise 02</button>
+            <button type="button" class="ed-filter-btn" data-filter="ai">AI &amp; Habits 02</button>
+          </div>
+        </div>
+
+        <div class="ed-projects" id="project-grid"></div>
+      </div>
+    </section>
+
+    <!-- Animated Showreel Teaser (Dribbble Signature) -->
+    <section class="ed-reel-wrap" id="reel">
+      <div class="ed-container">
+        <div class="ed-reel reveal" id="reel-trigger" role="button" tabindex="0" aria-label="Play interactive showcase reel">
+          <img class="ed-reel__bg-img" src="./assets/kj/karan-desk.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+          <div class="ed-reel__content">
+            <button type="button" class="ed-reel__play" aria-label="Play showreel">▶</button>
+            <div class="ed-reel__label">Watch Showcase Reel</div>
+            <div class="ed-reel__stamp">©2026 Karan Jagota · 4 Live Full-Stack Platforms</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About + Animated AI Proxy / RAG / MCP Architecture -->
+    <section class="ed-section ed-impact" id="about">
+      <div class="ed-impact__starburst ed-star--spin" data-star aria-hidden="true"></div>
+      <div class="ed-container">
+        <div class="reveal">
+          <span class="ed-pill">
+            <span class="ed-star" data-star></span>
+            Karan Jagota · KJ
+          </span>
+          <h2 class="ed-dual-title ed-impact__title">
+            AI Automation Engineer <span class="muted">LLM Agents, RAG, MCP</span>
+          </h2>
+        </div>
+
+        <div class="ed-about-grid">
+          <div class="ed-skew-photo reveal reveal-delay-1">
+            <img src="./assets/kj/karan-desk.jpg" alt="Karan Jagota working at dual monitors" loading="lazy" decoding="async" />
+            <span class="ed-skew-photo__tag">KJ · Workspace</span>
+          </div>
+
+          <!-- Pure Animated Vector Architecture (replaces removed illustration) -->
+          <div class="ed-mcp-stage reveal reveal-delay-2" aria-label="Animated AI Proxy, RAG and MCP architecture flow">
+            <div class="ed-mcp-head">
+              <span style="display:inline-flex;align-items:center;gap:8px;">
+                <span class="ed-live-dot"></span>
+                AI PROXY + MCP ORCHESTRATOR
+              </span>
+              <span>LIVE FLOW</span>
+            </div>
+
+            <svg class="ed-mcp-svg" viewBox="0 0 600 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Animated Flow Lines: Providers -> MCP Core -->
+              <path d="M135 58 C 200 58, 200 132, 232 132" stroke="#4ade80" stroke-width="2" class="ed-flow-path" />
+              <path d="M300 58 L 300 106" stroke="#ff824f" stroke-width="2" class="ed-flow-path" />
+              <path d="M465 58 C 400 58, 400 132, 368 132" stroke="#60a5fa" stroke-width="2" class="ed-flow-path" />
+
+              <!-- Animated Flow Lines: MCP Core -> Downstream -->
+              <path d="M232 152 C 165 152, 110 175, 95 210" stroke="#ffb099" stroke-width="2" class="ed-flow-path" />
+              <path d="M274 166 L 232 210" stroke="#ffb099" stroke-width="2" class="ed-flow-path" />
+              <path d="M326 166 L 368 210" stroke="#ffb099" stroke-width="2" class="ed-flow-path" />
+              <path d="M368 152 C 435 152, 490 175, 505 210" stroke="#ffb099" stroke-width="2" class="ed-flow-path" />
+
+              <!-- Top LLM Nodes -->
+              <g>
+                <rect x="64" y="28" width="142" height="44" rx="4" fill="#18271e" stroke="#4ade80" stroke-width="1.2" />
+                <text x="135" y="54" text-anchor="middle" fill="#bbf7d0" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">OpenAI GPT</text>
+              </g>
+              <g>
+                <rect x="229" y="28" width="142" height="44" rx="4" fill="#2b1912" stroke="#ff7a4d" stroke-width="1.2" />
+                <text x="300" y="54" text-anchor="middle" fill="#fed7aa" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Claude Agent</text>
+              </g>
+              <g>
+                <rect x="394" y="28" width="142" height="44" rx="4" fill="#172033" stroke="#60a5fa" stroke-width="1.2" />
+                <text x="465" y="54" text-anchor="middle" fill="#bfdbfe" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Gemini Vision</text>
+              </g>
+
+              <!-- Core MCP Hub -->
+              <g class="ed-node-pulse">
+                <rect x="190" y="106" width="220" height="60" rx="6" fill="#e34c21" stroke="#ff9a76" stroke-width="1.6" />
+                <text x="300" y="132" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="13" font-weight="800" letter-spacing="0.04em">MCP SERVER (.NET / NODE)</text>
+                <text x="300" y="150" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="JetBrains Mono, monospace" font-size="10">Auth · Tool Router · Observability</text>
+              </g>
+
+              <!-- Downstream Capability Nodes -->
+              <g>
+                <rect x="34" y="210" width="122" height="44" rx="4" fill="#1c1c20" stroke="rgba(255,255,255,0.22)" />
+                <text x="95" y="236" text-anchor="middle" fill="#f4f4f5" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">AI Tools</text>
+              </g>
+              <g>
+                <rect x="171" y="210" width="122" height="44" rx="4" fill="#1c1c20" stroke="rgba(255,255,255,0.22)" />
+                <text x="232" y="236" text-anchor="middle" fill="#f4f4f5" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">RAG Engine</text>
+              </g>
+              <g>
+                <rect x="307" y="210" width="122" height="44" rx="4" fill="#1c1c20" stroke="rgba(255,255,255,0.22)" />
+                <text x="368" y="236" text-anchor="middle" fill="#f4f4f5" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">Vector DB</text>
+              </g>
+              <g>
+                <rect x="444" y="210" width="122" height="44" rx="4" fill="#1c1c20" stroke="rgba(255,255,255,0.22)" />
+                <text x="505" y="236" text-anchor="middle" fill="#f4f4f5" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">SQL / APIs</text>
+              </g>
+            </svg>
+
+            <div class="ed-mcp-head" style="color:rgba(255,255,255,0.58);">
+              <span>LLM Agents · Structured Output · Function Calling</span>
+              <span>.NET · Node.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Concrete Engineering Delivery + Artwork -->
+        <div class="ed-journey reveal">
+          <div class="ed-journey__copy">
+            <span class="ed-pill">
+              <span class="ed-star" data-star></span>
+              What I Deliver
+            </span>
+            <h3>Production APIs, ERPs &amp; <span>AI Automation</span></h3>
+            <p>
+              I build end-to-end systems combining .NET Core and Node.js backends with practical AI —
+              from multi-tenant GST billing and Gemini Vision OCR pipelines to MCP servers, RAG search,
+              and role-secured client portals.
+            </p>
+            <div class="ed-journey__chips">
+              <span>.NET Core / C#</span>
+              <span>Node.js / NestJS</span>
+              <span>LLM Agents / RAG</span>
+              <span>MCP Servers</span>
+              <span>SQL / PostgreSQL</span>
+              <span>Azure / Docker</span>
+            </div>
+            <button type="button" class="ed-btn ed-btn--dark" id="open-journey-zoom">
+              View Full Artwork ↗
+            </button>
+          </div>
+          <div class="ed-journey__frame" id="journey-frame" role="button" tabindex="0" aria-label="Enlarge Karan Jagota workspace artwork">
+            <img src="./assets/kj/karan-journey.jpg" alt="Karan Jagota — .NET, AI Proxy and MCP workflow illustration" loading="lazy" decoding="async" />
+            <div class="ed-journey__cap">
+              <span>.NET · AI · MCP</span>
+              <span>/Click to enlarge</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ed-bento">
+          <div class="ed-metric-stack reveal reveal-delay-1">
+            <div class="ed-metric-card">
+              <div class="ed-metric-card__num" data-count="4" data-pad="2">04</div>
+              <div>
+                <div class="ed-metric-card__label">Full-Stack Case Studies</div>
+                <div class="ed-metric-card__sub">Guided live demos with interactive "Try Demo" role logins available on request.</div>
+              </div>
+            </div>
+            <div class="ed-metric-card">
+              <div class="ed-metric-card__num" data-count="100" data-suffix="%">100%</div>
+              <div>
+                <div class="ed-metric-card__label">Fictional Sample Data</div>
+                <div class="ed-metric-card__sub">Every screenshot and demo uses fictional companies, records, and accounts only.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-feature-dark reveal reveal-delay-2">
+            <div>
+              <span class="ed-pill ed-pill--glass">Shared Demo Auth</span>
+              <h3>Real Backend RBAC, Zero Hardcoded Passwords</h3>
+              <p>
+                Every showcase runs real password hashing (<code>bcryptjs</code>, <code>BCrypt.Net</code>,
+                <code>Argon2id</code>, <code>scrypt</code>) seeded strictly from <code>DEMO_PASSWORD</code>.
+                Registration, reset, SSO, and deletion return <code>403</code>.
+              </p>
+            </div>
+            <div class="ed-role-list">
+              <div class="ed-role-item"><span>Admin — Full Access</span><code>admin@demo.example</code></div>
+              <div class="ed-role-item"><span>Manager — Workflows</span><code>manager@demo.example</code></div>
+              <div class="ed-role-item"><span>User — Read-Only</span><code>user@demo.example</code></div>
+            </div>
+          </div>
+
+          <div class="ed-feature-orange reveal reveal-delay-3">
+            <div class="ed-chip-row">
+              <span class="ed-chip-light">AI Vision OCR</span>
+              <span class="ed-chip-light">Offline Fallback</span>
+              <span class="ed-chip-light">QuestPDF</span>
+            </div>
+            <div>
+              <h3>Upload a Photo.<br />Generate a Bill.</h3>
+              <p style="margin:12px 0 0;font-size:13.5px;line-height:1.55;opacity:0.94;">
+                Billing Sync extracts vendor, GSTIN, dates, and line items from uploaded receipt images
+                using Gemini Vision or a deterministic offline parser.
+              </p>
+            </div>
+            <button type="button" class="ed-btn" style="background:#111;color:#fff;align-self:flex-start;" id="open-billing-case">
+              Open Case Study ↗
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Charcoal Core Highlights -->
+    <section class="ed-awards" id="highlights">
+      <div class="ed-container">
+        <div class="ed-awards__header reveal">
+          <div>
+            <span class="ed-pill ed-pill--glass">
+              <span class="ed-star" data-star></span>
+              Key Engineering
+            </span>
+            <h2 class="ed-awards__title">Core <span>Highlights</span></h2>
+          </div>
+          <div style="font-size:12px;color:#a1a1aa;max-width:340px;line-height:1.55;text-transform:uppercase;letter-spacing:0.05em;">
+            Architecture &amp; AI capabilities demonstrated across my selected case studies.
+          </div>
+        </div>
+
+        <div class="ed-award-row reveal">
+          <div class="ed-award-tile"><span class="ed-star" style="width:26px;height:26px;color:#fff;" data-star></span></div>
+          <div>
+            <h3>AI Picture-to-Bill Extraction &amp; GST Engine</h3>
+            <p>Multipart receipt image upload, Gemini Vision JSON extraction with offline demo fallback, editable GST line items, and QuestPDF invoice export.</p>
+          </div>
+          <div class="ed-award-meta">Billing Sync<br />.NET 9 · 2026</div>
+        </div>
+
+        <div class="ed-award-row reveal reveal-delay-1">
+          <div class="ed-award-tile"><span class="ed-star" style="width:26px;height:26px;color:#fff;" data-star></span></div>
+          <div>
+            <h3>Timed Proctored Assessments &amp; Live Coding</h3>
+            <p>Monaco editor, deterministic offline mock compiler, CSV/XLSX/JSON bulk import, Socket.IO candidate tracking, and PDF/Excel report exports.</p>
+          </div>
+          <div class="ed-award-meta">AI Assessment<br />Vue 3 · 2026</div>
+        </div>
+
+        <div class="ed-award-row reveal reveal-delay-2">
+          <div class="ed-award-tile"><span class="ed-star" style="width:26px;height:26px;color:#fff;" data-star></span></div>
+          <div>
+            <h3>Discipline, Commitments &amp; Smart Alarm Platform</h3>
+            <p>NestJS monorepo with Argon2id auth, member streak dashboard, manager moderation queue, mocked AI evidence review, and MySQL/Redis Compose stack.</p>
+          </div>
+          <div class="ed-award-meta">Daily Habits<br />NestJS · 2026</div>
+        </div>
+
+        <div class="ed-award-row reveal reveal-delay-3">
+          <div class="ed-award-tile"><span class="ed-star" style="width:26px;height:26px;color:#fff;" data-star></span></div>
+          <div>
+            <h3>Automation BFF, Invoice Ageing &amp; Granular RBAC</h3>
+            <p>Express 5 BFF with HttpOnly signed cookies, antiforgery tokens, 20-permission RBAC matrix, client scheduling, and live-generated bill PDFs.</p>
+          </div>
+          <div class="ed-award-meta">TaxFlow Portal<br />Express 5 · 2026</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smooth FAQ Accordion -->
+    <section class="ed-section" id="faq">
+      <div class="ed-container ed-faq__grid">
+        <div class="reveal">
+          <h2 class="ed-dual-title ed-faq__title">
+            Frequently <span class="muted">Asked</span><br />Questions
+          </h2>
+        </div>
+
+        <div class="ed-faq__list reveal reveal-delay-1">
+          <div class="ed-faq-item is-open">
+            <button type="button">
+              <span>1. How do I sign in to each live showcase?</span>
+              <span class="ed-faq-item__icon">+</span>
+            </button>
+            <div class="ed-faq-item__panel">
+              <div class="ed-faq-item__body">
+                <p>Every app includes an Admin / Manager / User role switcher and a <strong>Try Demo</strong> button backed by real hashed authentication using <code>admin@demo.example</code>, <code>manager@demo.example</code>, and <code>user@demo.example</code>.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-faq-item">
+            <button type="button">
+              <span>2. How does the AI Bill Scanner in Billing Sync work?</span>
+              <span class="ed-faq-item__icon">+</span>
+            </button>
+            <div class="ed-faq-item__panel">
+              <div class="ed-faq-item__body">
+                <p>Upload any JPG, PNG, WebP, or GIF bill photo at <code>/invoices/ai-scan</code>. With Gemini Vision OCR enabled it extracts vendor, GSTIN, dates, and line items straight into an editable GST invoice with instant PDF export.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-faq-item">
+            <button type="button">
+              <span>3. Is any real client or personal data shown?</span>
+              <span class="ed-faq-item__icon">+</span>
+            </button>
+            <div class="ed-faq-item__panel">
+              <div class="ed-faq-item__body">
+                <p>No. Every showcase screen, invoice, customer, and account uses fictional sample data (<code>@example.com</code> / <code>@demo.example</code>) with zero real client records or secrets.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-faq-item">
+            <button type="button">
+              <span>4. Can I try a live demo or review the architecture?</span>
+              <span class="ed-faq-item__icon">+</span>
+            </button>
+            <div class="ed-faq-item__panel">
+              <div class="ed-faq-item__body">
+                <p>Yes — full source repositories are kept private, and live guided demos (with instant Admin / Manager / User role logins) are available on request via <a href="mailto:karanjagota@gmail.com?subject=Live%20Demo%20Request" style="text-decoration:underline;">email</a> or <a href="https://www.upwork.com/freelancers/~01c5beaef6f75043d1?mp_source=share" target="_blank" rel="noreferrer" style="text-decoration:underline;">Upwork</a>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atmospheric Contact CTA -->
+    <section class="ed-contact-cta" id="contact">
+      <div class="ed-contact-cta__mesh" aria-hidden="true"></div>
+      <img class="ed-contact-cta__portrait" src="./assets/kj/karan-portrait-mono.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+      <div class="ed-container ed-contact-cta__grid">
+        <div class="ed-form-card reveal">
+          <div class="ed-form-card__head">
+            <span>KJ Karan Jagota</span>
+            <span style="font-size:11px;opacity:0.8;">INQUIRY</span>
+          </div>
+          <form id="contact-form">
+            <input type="text" name="name" placeholder="Full Name*" required />
+            <input type="email" name="email" placeholder="E-mail*" required />
+            <textarea name="message" rows="4" placeholder="Message*" required></textarea>
+            <button type="submit" class="ed-btn ed-btn--dark" style="width:100%;">Send Message</button>
+            <div class="ed-form-status" id="form-status"></div>
+          </form>
+        </div>
+
+        <div class="ed-cta-copy reveal reveal-delay-1">
+          <div class="ed-cta-copy__eyebrow">Contact Me <span style="color:#ff9472;margin:0 8px;">+</span> Available</div>
+          <h2>Let's Create Together</h2>
+          <p>
+            Building AI agents, RAG pipelines, MCP servers, or full-stack .NET &amp; Node.js platforms?
+            Send a message or click any showcase card above to inspect the live app.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2x2 Get In Touch Bento -->
+    <section class="ed-touch">
+      <div class="ed-container ed-touch__grid">
+        <div class="reveal">
+          <span class="ed-pill">
+            <span class="ed-star" data-star></span>
+            Ready to Explore?
+          </span>
+          <h2 class="ed-dual-title" style="font-size:clamp(2.4rem,4.6vw,3.8rem);">
+            Get In <span class="muted">Touch</span>
+          </h2>
+          <a href="https://www.upwork.com/freelancers/~01c5beaef6f75043d1?mp_source=share" target="_blank" rel="noreferrer" class="ed-split-btn">
+            <span class="ed-split-btn__label">Hire on Upwork</span>
+            <span class="ed-split-btn__arrow">↗</span>
+          </a>
+        </div>
+
+        <div class="ed-info-grid reveal reveal-delay-1">
+          <div class="ed-info-tile">
+            <div class="ed-info-tile__label">Upwork:</div>
+            <div class="ed-info-tile__value" style="text-transform:none;">
+              <a href="https://www.upwork.com/freelancers/~01c5beaef6f75043d1?mp_source=share" target="_blank" rel="noreferrer" style="text-decoration:underline;text-underline-offset:3px;">View Upwork Profile ↗</a>
+            </div>
+          </div>
+          <div class="ed-info-tile">
+            <div class="ed-info-tile__label">Specialties:</div>
+            <div class="ed-info-tile__value">LLM Agents · RAG · MCP</div>
+          </div>
+          <div class="ed-info-tile">
+            <div class="ed-info-tile__label">Backend:</div>
+            <div class="ed-info-tile__value">.NET 9/10 · Node.js</div>
+          </div>
+          <div class="ed-info-tile">
+            <div class="ed-info-tile__label">Email:</div>
+            <div class="ed-info-tile__value" style="text-transform:none;">
+              <a href="mailto:karanjagota@gmail.com" style="text-decoration:underline;text-underline-offset:3px;">karanjagota@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="ed-footer">
+      <div class="ed-container ed-footer__inner">
+        <span>©2026 Karan Jagota · KJ — AI Automation Engineer | LLM Agents, RAG, MCP | .NET, Node.js</span>
+        <span>
+          <a href="https://www.upwork.com/freelancers/~01c5beaef6f75043d1?mp_source=share" target="_blank" rel="noreferrer" style="text-decoration:underline;text-underline-offset:3px;">Upwork</a>
+          &nbsp;·&nbsp;
+          <a href="mailto:karanjagota@gmail.com" style="text-decoration:underline;text-underline-offset:3px;">karanjagota@gmail.com</a>
+        </span>
+      </div>
+    </footer>
+
+    <!-- Interactive Case Study Modal -->
+    <div class="ed-modal" id="case-modal" role="dialog" aria-modal="true" aria-label="Project case study">
+      <div class="ed-modal__box">
+        <div class="ed-modal__bar">
+          <span id="case-modal-label">Case Study</span>
+          <button type="button" class="ed-modal__close" id="case-close">Close</button>
+        </div>
+        <div class="ed-case-body">
+          <div class="ed-case-gallery">
+            <img class="ed-case-main-img" id="case-main-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+            <div class="ed-case-thumbs" id="case-thumbs"></div>
+          </div>
+          <div class="ed-case-info">
+            <span class="ed-pill" style="align-self:flex-start;" id="case-cat">Category</span>
+            <h3 id="case-title">Project Title</h3>
+            <p id="case-summary"></p>
+            <ul class="ed-case-highlights" id="case-highlights"></ul>
+            <div class="ed-case-tags" id="case-tags"></div>
+            <p style="font-size:12px;color:var(--ed-muted);margin:0;">
+              Full source code is kept in a private repository. Request access or a live walkthrough anytime.
+            </p>
+            <div style="display:flex;gap:10px;margin-top:auto;padding-top:10px;">
+              <a href="mailto:karanjagota@gmail.com?subject=Live%20Demo%20Request" class="ed-btn ed-btn--dark" style="flex:1;" id="case-live-link">Request Live Demo ↗</a>
+              <a href="https://www.upwork.com/freelancers/~01c5beaef6f75043d1?mp_source=share" target="_blank" rel="noreferrer" class="ed-btn ed-btn--line" id="case-readme-link">Upwork Profile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fullscreen Artwork Lightbox -->
+    <div class="ed-modal" id="img-modal" role="dialog" aria-modal="true" aria-label="Artwork preview">
+      <div class="ed-modal__box ed-modal__box--dark" style="width:min(860px,100%);">
+        <div class="ed-modal__bar">
+          <span id="img-modal-label">Karan Jagota — My Journey</span>
+          <button type="button" class="ed-modal__close" id="img-modal-close">Close</button>
+        </div>
+        <img id="img-modal-el" src="./assets/kj/karan-journey.jpg" alt="Karan Jagota workspace illustration" loading="lazy" decoding="async" style="width:100%;max-height:80vh;object-fit:contain;background:#111113;" />
+      </div>
+    </div>
+
+    <!-- Auto-Playing Showreel Modal -->
+    <div class="ed-modal" id="reel-modal" role="dialog" aria-modal="true" aria-label="Showcase reel player">
+      <div class="ed-modal__box ed-modal__box--dark">
+        <div class="ed-modal__bar">
+          <span>KJ Interactive Showcase Reel</span>
+          <button type="button" class="ed-modal__close" id="reel-close">Close</button>
+        </div>
+        <div class="ed-reel-player">
+          <img id="reel-img" src="./finledger/docs/screenshots/06-ai-bill-scanner.png" alt="Showreel slide" />
+          <div class="ed-reel-player__overlay">
+            <div>
+              <div style="font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#ff8f6c;" id="reel-meta">01 / 04 · Billing Sync</div>
+              <div style="font-size:clamp(1.25rem,2.6vw,2rem);font-weight:800;letter-spacing:-0.03em;margin-top:4px;" id="reel-caption">AI Bill Scanner — Photo to GST Invoice</div>
+            </div>
+            <button type="button" class="ed-btn" style="background:#fff;color:#111;" id="reel-next">Next ↗</button>
+          </div>
+        </div>
+        <div class="ed-reel-player__bar">
+          <div class="ed-reel-player__fill" id="reel-progress"></div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const STAR_SVG = `
+        <svg viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square">
+          <line x1="12" y1="2" x2="12" y2="22"/>
+          <line x1="2" y1="12" x2="22" y2="12"/>
+          <line x1="4.9" y1="4.9" x2="19.1" y2="19.1"/>
+          <line x1="19.1" y1="4.9" x2="4.9" y2="19.1"/>
+        </svg>`;
+      document.querySelectorAll('[data-star]').forEach((el) => { el.innerHTML = STAR_SVG; });
+
+      const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+
+      const PROJECTS = [
+        {
+          slug: 'finledger',
+          index: '01',
+          name: 'Billing Sync',
+          stage: 'teal',
+          urlLabel: 'billing-sync.demo/invoices/ai-scan',
+          category: 'enterprise',
+          catLabel: '/AI Vision · .NET 9',
+          tagline: 'Upload a bill photo — AI extracts GST line items and creates a real invoice & PDF.',
+          summary: 'Multi-tenant GST billing, payroll ERP, QuestPDF exports, SignalR updates, and an integrated AI Bill Scanner supporting Gemini Vision OCR or offline deterministic extraction.',
+          highlights: [
+            'Multipart receipt upload → editable CGST/SGST/IGST line items → saved invoice',
+            'Optional live Gemini Vision API (GEMINI_API_KEY) with zero-key offline demo mode',
+            '.NET 9 + EF Core SQLite + BCrypt.Net JWT RBAC across 3 roles',
+          ],
+          tags: ['.NET 9', 'React', 'Tailwind v4', 'Gemini Vision', 'QuestPDF', 'SignalR'],
+          localUrl: 'http://localhost:5175/invoices/ai-scan',
+          demoUrl: 'mailto:karanjagota@gmail.com?subject=Live%20Demo%20%26%20Code%20Access%20%E2%80%94%20Billing%20Sync',
+          readmePath: 'mailto:karanjagota@gmail.com?subject=Architecture%20Walkthrough%20%E2%80%94%20Billing%20Sync',
+          screenshots: [
+            { src: './finledger/docs/screenshots/06-ai-bill-scanner.png', label: 'AI Bill Scanner' },
+            { src: './finledger/docs/screenshots/02-dashboard.png', label: 'Tenant Dashboard' },
+            { src: './finledger/docs/screenshots/03-invoices.png', label: 'GST Invoices' },
+            { src: './finledger/docs/screenshots/04-payroll.png', label: 'Payroll Workspace' },
+          ],
+        },
+        {
+          slug: 'evalforge',
+          index: '02',
+          name: 'AI Assessment',
+          stage: 'indigo',
+          urlLabel: 'ai-assessment.demo/exams',
+          category: 'ai',
+          catLabel: '/Vue 3 · Express',
+          tagline: 'Proctored technical exams with Monaco editor, mock compiler & live Socket.IO tracking.',
+          summary: 'Full online assessment platform with admin authoring, candidate exam portal, CSV/XLSX/JSON bulk import/export, automated test-case scoring, and live PDF/Excel reporting.',
+          highlights: [
+            'Dedicated Admin Console (:5174) and Candidate Exam Portal (:5173)',
+            'Deterministic offline mock compiler for zero-dependency coding evaluation',
+            'Real bcryptjs + JWT RBAC with embedded demo store & Postgres migrations',
+          ],
+          tags: ['Vue 3', 'Vuetify', 'Monaco', 'Express', 'PostgreSQL', 'Socket.IO'],
+          localUrl: 'http://localhost:5174',
+          demoUrl: 'mailto:karanjagota@gmail.com?subject=Live%20Demo%20%26%20Code%20Access%20%E2%80%94%20AI%20Assessment',
+          readmePath: 'mailto:karanjagota@gmail.com?subject=Architecture%20Walkthrough%20%E2%80%94%20AI%20Assessment',
+          screenshots: [
+            { src: './evalforge/docs/screenshots/02-dashboard.png', label: 'Exams Dashboard' },
+            { src: './evalforge/docs/screenshots/01-login.png', label: 'Login & Role Picker' },
+            { src: './evalforge/docs/screenshots/03-candidates.png', label: 'Candidates' },
+            { src: './evalforge/docs/screenshots/04-candidate-portal.png', label: 'Candidate Portal' },
+          ],
+        },
+        {
+          slug: 'focuspact',
+          index: '03',
+          name: 'Daily Habits / Monk Mode',
+          stage: 'amber',
+          urlLabel: 'daily-habits.demo/analytics',
+          category: 'ai',
+          catLabel: '/NestJS · React 19',
+          tagline: 'Discipline & smart alarm monorepo with strict deadlines, analytics & streak verification.',
+          summary: 'Cross-platform habit accountability platform pairing a React 19 analytics console and member focus workspace with a NestJS + Prisma API and Argon2id security.',
+          highlights: [
+            'Distinct Admin analytics, Manager moderation, and Member focus workspaces',
+            'Mocked AI evidence review, push notifications, and Health Connect adapters',
+            'MySQL 8.4 + Redis + MinIO production architecture with containerized deployment',
+          ],
+          tags: ['React 19', 'NestJS', 'Prisma', 'MySQL', 'Redis', 'Argon2id'],
+          localUrl: 'http://localhost:5176',
+          demoUrl: 'mailto:karanjagota@gmail.com?subject=Live%20Demo%20%26%20Code%20Access%20%E2%80%94%20Daily%20Habits%20%2F%20Monk%20Mode',
+          readmePath: 'mailto:karanjagota@gmail.com?subject=Architecture%20Walkthrough%20%E2%80%94%20Daily%20Habits%20%2F%20Monk%20Mode',
+          screenshots: [
+            { src: './focuspact/docs/screenshots/admin-overview.png', label: 'Analytics Console' },
+            { src: './focuspact/docs/screenshots/login.png', label: 'Dark Mode Login' },
+            { src: './focuspact/docs/screenshots/manager-moderation.png', label: 'Moderation Queue' },
+            { src: './focuspact/docs/screenshots/user-dashboard.png', label: 'Member Workspace' },
+          ],
+        },
+        {
+          slug: 'taxflow-portal',
+          index: '04',
+          name: 'TaxFlow Portal Demo',
+          stage: 'rose',
+          urlLabel: 'taxflow-portal.demo/dashboard',
+          category: 'enterprise',
+          catLabel: '/Express 5 · .NET 10',
+          tagline: 'Automation BFF with bill review, invoice ageing buckets, scheduling & 20-perm RBAC.',
+          summary: 'Enterprise tax & accounting automation portal featuring an Express 5 BFF, HttpOnly signed cookies, antiforgery tokens, and live PDF generation.',
+          highlights: [
+            'Salted scrypt password hashing, HttpOnly cookie sessions & X-XSRF-TOKEN CSRF',
+            '20-permission matrix across Administrator, Manager, and User roles',
+            'Mocked QuickBooks, Scheduling, Zoom, SMS, Email & Document Sync adapters',
+          ],
+          tags: ['React 19', 'MUI', 'Express 5 BFF', '.NET 10 Ref', 'Azure Bicep'],
+          localUrl: 'http://localhost:5177',
+          demoUrl: 'mailto:karanjagota@gmail.com?subject=Live%20Demo%20%26%20Code%20Access%20%E2%80%94%20TaxFlow%20Portal%20Demo',
+          readmePath: 'mailto:karanjagota@gmail.com?subject=Architecture%20Walkthrough%20%E2%80%94%20TaxFlow%20Portal%20Demo',
+          screenshots: [
+            { src: './taxflow-portal/docs/screenshots/dashboard.png', label: 'Ageing Dashboard' },
+            { src: './taxflow-portal/docs/screenshots/login.png', label: 'Split-Screen Login' },
+            { src: './taxflow-portal/docs/screenshots/clients.png', label: 'Client Registry' },
+            { src: './taxflow-portal/docs/screenshots/scheduling.png', label: 'Scheduling' },
+          ],
+        },
+      ];
+
+      // 1. Render Gallery-Framed Projects
+      const grid = document.getElementById('project-grid');
+      function renderProjects(filter = 'all') {
+        grid.innerHTML = '';
+        const list = filter === 'all' ? PROJECTS : PROJECTS.filter((p) => p.category === filter);
+        list.forEach((p, i) => {
+          const card = document.createElement('article');
+          card.className = `ed-project-card reveal is-visible`;
+          card.innerHTML = `
+            <div class="ed-stage ed-stage--${p.stage}">
+              <span class="ed-stage__index">${p.index} / Showcase</span>
+              <div class="ed-stage__browser">
+                <div class="ed-stage__chrome">
+                  <i></i><i></i><i></i>
+                  <span>${p.urlLabel}</span>
+                </div>
+                <img src="${p.screenshots[0].src}" alt="${p.name} — ${p.screenshots[0].label}" loading="lazy" decoding="async" />
+              </div>
+              <div class="ed-stage__cursor">View ↗</div>
+            </div>
+            <div class="ed-project-card__meta">
+              <span class="ed-project-card__name">
+                <span class="ed-star">${STAR_SVG}</span>
+                ${p.name}
+              </span>
+              <span class="ed-project-card__cat">${p.catLabel}</span>
+            </div>
+            <p class="ed-project-card__tagline">${p.tagline}</p>
+          `;
+          card.addEventListener('click', () => openCaseStudy(p));
+          grid.appendChild(card);
+        });
+      }
+
+      document.querySelectorAll('.ed-filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.ed-filter-btn').forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          renderProjects(btn.dataset.filter);
+        });
+      });
+
+      // 2. Interactive Case Study Modal
+      const caseModal = document.getElementById('case-modal');
+      function openCaseStudy(p) {
+        document.getElementById('case-modal-label').textContent = `${p.index} · ${p.name}`;
+        document.getElementById('case-cat').textContent = p.catLabel.replace(/^\//, '');
+        document.getElementById('case-title').textContent = p.name;
+        document.getElementById('case-summary').textContent = p.summary;
+        document.getElementById('case-highlights').innerHTML = p.highlights.map((h) => `<li>${h}</li>`).join('');
+        document.getElementById('case-tags').innerHTML = p.tags.map((t) => `<span>${t}</span>`).join('');
+        const liveBtn = document.getElementById('case-live-link');
+        const readmeBtn = document.getElementById('case-readme-link');
+        liveBtn.href = isLocal ? p.localUrl : p.demoUrl;
+        liveBtn.textContent = isLocal ? 'Open Live Demo ↗' : 'Request Live Demo ↗';
+        if (isLocal) {
+          liveBtn.target = '_blank';
+          liveBtn.rel = 'noreferrer';
+        } else {
+          liveBtn.removeAttribute('target');
+          liveBtn.removeAttribute('rel');
+        }
+        readmeBtn.href = p.readmePath;
+        readmeBtn.textContent = 'Request Code Access';
+        readmeBtn.removeAttribute('target');
+        readmeBtn.removeAttribute('rel');
+
+        const mainImg = document.getElementById('case-main-img');
+        mainImg.src = p.screenshots[0].src;
+        mainImg.alt = p.screenshots[0].label;
+
+        const thumbs = document.getElementById('case-thumbs');
+        thumbs.innerHTML = p.screenshots.map((s, idx) => `
+          <button type="button" class="ed-case-thumb ${idx === 0 ? 'is-active' : ''}" data-idx="${idx}" title="${s.label}">
+            <img src="${s.src}" alt="${s.label}" />
+          </button>
+        `).join('');
+        thumbs.querySelectorAll('.ed-case-thumb').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const shot = p.screenshots[Number(btn.dataset.idx)];
+            mainImg.src = shot.src;
+            mainImg.alt = shot.label;
+            thumbs.querySelectorAll('.ed-case-thumb').forEach((b) => b.classList.remove('is-active'));
+            btn.classList.add('is-active');
+          });
+        });
+
+        caseModal.classList.add('is-open');
+      }
+
+      document.getElementById('hero-featured-card').addEventListener('click', () => openCaseStudy(PROJECTS[0]));
+      document.getElementById('open-billing-case').addEventListener('click', () => openCaseStudy(PROJECTS[0]));
+      document.getElementById('case-close').addEventListener('click', () => caseModal.classList.remove('is-open'));
+      caseModal.addEventListener('click', (e) => { if (e.target === caseModal) caseModal.classList.remove('is-open'); });
+
+      // 3. Auto-Playing Showreel Modal
+      const REEL_SLIDES = PROJECTS.map((p) => ({
+        src: p.screenshots[0].src,
+        meta: `${p.index} / 04 · ${p.name}`,
+        caption: p.tagline,
+      }));
+      let reelIdx = 0;
+      let reelTimer = null;
+      let reelPct = 0;
+      const reelModal = document.getElementById('reel-modal');
+      const reelImg = document.getElementById('reel-img');
+      const reelMeta = document.getElementById('reel-meta');
+      const reelCaption = document.getElementById('reel-caption');
+      const reelProgress = document.getElementById('reel-progress');
+
+      function showReelSlide(idx) {
+        reelIdx = (idx + REEL_SLIDES.length) % REEL_SLIDES.length;
+        const slide = REEL_SLIDES[reelIdx];
+        reelImg.style.opacity = '0.2';
+        setTimeout(() => {
+          reelImg.src = slide.src;
+          reelMeta.textContent = slide.meta;
+          reelCaption.textContent = slide.caption;
+          reelImg.style.opacity = '1';
+        }, 160);
+        reelPct = 0;
+        reelProgress.style.width = '0%';
+      }
+
+      function startReel() {
+        reelModal.classList.add('is-open');
+        showReelSlide(0);
+        clearInterval(reelTimer);
+        reelTimer = setInterval(() => {
+          reelPct += 2.5;
+          reelProgress.style.width = `${Math.min(reelPct, 100)}%`;
+          if (reelPct >= 100) showReelSlide(reelIdx + 1);
+        }, 100);
+      }
+
+      function stopReel() {
+        reelModal.classList.remove('is-open');
+        clearInterval(reelTimer);
+      }
+
+      document.getElementById('reel-trigger').addEventListener('click', startReel);
+      document.getElementById('reel-next').addEventListener('click', () => showReelSlide(reelIdx + 1));
+      document.getElementById('reel-close').addEventListener('click', stopReel);
+      reelModal.addEventListener('click', (e) => { if (e.target === reelModal) stopReel(); });
+
+      // 4. Smooth Scroll Reveals & Metric Counters
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            entry.target.querySelectorAll('[data-count]').forEach(animateCounter);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.14 });
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+      function animateCounter(el) {
+        if (el.dataset.done) return;
+        el.dataset.done = '1';
+        const target = Number(el.dataset.count);
+        const pad = Number(el.dataset.pad || 0);
+        const suffix = el.dataset.suffix || '';
+        const start = performance.now();
+        const dur = 1100;
+        function tick(now) {
+          const t = Math.min((now - start) / dur, 1);
+          const eased = 1 - Math.pow(1 - t, 3);
+          const val = Math.round(eased * target);
+          el.textContent = String(val).padStart(pad, '0') + suffix;
+          if (t < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      }
+
+      // 5. Scroll Progress, Navbar Glass Morph, & Hero Parallax
+      const navbar = document.getElementById('navbar');
+      const progressBar = document.getElementById('scroll-progress');
+      const watermark = document.getElementById('hero-watermark');
+      const portraitWrap = document.getElementById('hero-portrait-wrap');
+
+      let ticking = false;
+      function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          const y = window.scrollY;
+          const docH = document.documentElement.scrollHeight - window.innerHeight;
+          progressBar.style.width = docH > 0 ? `${(y / docH) * 100}%` : '0%';
+          navbar.classList.toggle('is-scrolled', y > 60);
+          if (window.innerWidth > 1024 && y < 950) {
+            watermark.style.transform = `translate3d(-50%, ${y * 0.22}px, 0)`;
+            portraitWrap.style.transform = `translate3d(-50%, ${y * 0.08}px, 0)`;
+          } else if (window.innerWidth <= 1024) {
+            watermark.style.transform = '';
+            portraitWrap.style.transform = '';
+          }
+          ticking = false;
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // Subtle mouse parallax on hero watermark (desktop)
+      const hero = document.getElementById('home');
+      hero.addEventListener('mousemove', (e) => {
+        if (window.innerWidth < 1024) return;
+        const dx = (e.clientX / window.innerWidth - 0.5) * 26;
+        watermark.style.marginLeft = `${-dx}px`;
+      });
+
+      // 6. Smooth FAQ Accordion
+      document.querySelectorAll('.ed-faq-item button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.ed-faq-item');
+          const wasOpen = item.classList.contains('is-open');
+          document.querySelectorAll('.ed-faq-item').forEach((el) => el.classList.remove('is-open'));
+          if (!wasOpen) item.classList.add('is-open');
+        });
+      });
+
+      // Journey artwork fullscreen preview
+      const imgModal = document.getElementById('img-modal');
+      const openImgModal = () => imgModal.classList.add('is-open');
+      document.getElementById('journey-frame').addEventListener('click', openImgModal);
+      document.getElementById('open-journey-zoom').addEventListener('click', openImgModal);
+      document.getElementById('img-modal-close').addEventListener('click', () => imgModal.classList.remove('is-open'));
+      imgModal.addEventListener('click', (e) => { if (e.target === imgModal) imgModal.classList.remove('is-open'); });
+
+      // 7. Drawer & Escape Key
+      const drawer = document.getElementById('drawer');
+      document.getElementById('menu-open').addEventListener('click', () => drawer.classList.add('is-open'));
+      document.getElementById('menu-close').addEventListener('click', () => drawer.classList.remove('is-open'));
+      drawer.addEventListener('click', (e) => { if (e.target === drawer) drawer.classList.remove('is-open'); });
+      drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => drawer.classList.remove('is-open')));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          caseModal.classList.remove('is-open');
+          imgModal.classList.remove('is-open');
+          stopReel();
+          drawer.classList.remove('is-open');
+        }
+      });
+
+      // Contact form — opens prefilled mailto: to karanjagota@gmail.com
+      document.getElementById('contact-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const data = new FormData(e.target);
+        const name = String(data.get('name') || '').trim();
+        const email = String(data.get('email') || '').trim();
+        const message = String(data.get('message') || '').trim();
+        const subject = encodeURIComponent(`Portfolio Inquiry from ${name || 'Visitor'}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+        window.location.href = `mailto:karanjagota@gmail.com?subject=${subject}&body=${body}`;
+        document.getElementById('form-status').textContent = 'Opening your email app to send to karanjagota@gmail.com…';
+        e.target.reset();
+      });
+
+      renderProjects('all');
+    </script>
+  </body>
+</html>
